@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Project Status: Under Development
+=======
+Project Status: Initial Version
+>>>>>>> feature/add-introduction
